@@ -1,5 +1,25 @@
 [
   {
+    "version": "1.0.1",
+    "build": 2,
+    "date": "2026-12-11T10:00:15+00:00",
+    "date_rfc822": "Fri, 11 Dec 2026 10:00:15 +0000",
+    "notes": "Windows: the outage schedule site is reached through any network adapter past a VPN (all routes are tried at once); when the site does not answer, the panel says the schedule is from Telegram and why. Mac: plugs that report the power-on state as off/on/memory are no longer shown as misconfigured, and Fix writes the value the plug understands.",
+    "notes_ru": "Windows: сайт графика отключений загружается в обход VPN через любой сетевой адаптер (все маршруты пробуются одновременно); если сайт не ответил, панель сообщает, что график из Telegram, и почему. Mac: розетки, у которых состояние после пропадания питания называется off/on/memory, больше не помечаются как настроенные неправильно, а «Исправить» записывает понятное розетке значение.",
+    "page": "https://github.com/TkachenkoViacheslav/Releases/releases/tag/smartess-v1.0.1",
+    "mac": {
+      "url": "https://github.com/TkachenkoViacheslav/Releases/releases/download/smartess-v1.0.1/SmartESS-mac-1.0.1.zip",
+      "length": 3363236,
+      "signature": "wgwVBrbC0Rwh6sK4acNdoxwp3Q5GJYRVf8qDWC7mYNo5vY7VP43Ha3MZJMpmFuEh/KhKOaP2l0XSJa2wU9MoCA=="
+    },
+    "win": {
+      "exe_url": "https://github.com/TkachenkoViacheslav/Releases/releases/download/smartess-v1.0.1/SmartESS-win-x64-1.0.1.exe",
+      "zip_url": "https://github.com/TkachenkoViacheslav/Releases/releases/download/smartess-v1.0.1/SmartESS-win-x64-1.0.1.zip",
+      "sha256": "4ad050b9dc0ab58687319b7b6bf7ca6fa0bb121896fc3fda29d4e38f7157e9c4",
+      "size": 47450310
+    }
+  },
+  {
     "version": "1.0.0",
     "build": 1,
     "date": "2026-12-11T09:10:26+00:00",
