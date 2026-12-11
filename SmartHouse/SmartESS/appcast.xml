@@ -4,6 +4,16 @@
     <title>SmartESS</title>
     <link>https://github.com/TkachenkoViacheslav/Releases</link>
     <item>
+      <title>SmartESS 1.0.1</title>
+      <pubDate>Fri, 11 Dec 2026 10:00:15 +0000</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Windows: the outage schedule site is reached through any network adapter past a VPN (all routes are tried at once); when the site does not answer, the panel says the schedule is from Telegram and why. Mac: plugs that report the power-on state as off/on/memory are no longer shown as misconfigured, and Fix writes the value the plug understands.</p>]]></description>
+      <description xml:lang="ru"><![CDATA[<p>Windows: сайт графика отключений загружается в обход VPN через любой сетевой адаптер (все маршруты пробуются одновременно); если сайт не ответил, панель сообщает, что график из Telegram, и почему. Mac: розетки, у которых состояние после пропадания питания называется off/on/memory, больше не помечаются как настроенные неправильно, а «Исправить» записывает понятное розетке значение.</p>]]></description>
+      <enclosure url="https://github.com/TkachenkoViacheslav/Releases/releases/download/smartess-v1.0.1/SmartESS-mac-1.0.1.zip" length="3363236" type="application/octet-stream" sparkle:edSignature="wgwVBrbC0Rwh6sK4acNdoxwp3Q5GJYRVf8qDWC7mYNo5vY7VP43Ha3MZJMpmFuEh/KhKOaP2l0XSJa2wU9MoCA=="/>
+    </item>
+    <item>
       <title>SmartESS 1.0.0</title>
       <pubDate>Fri, 11 Dec 2026 09:10:26 +0000</pubDate>
       <sparkle:version>1</sparkle:version>
