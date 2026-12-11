@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>SmartESS</title>
+    <link>https://github.com/TkachenkoViacheslav/Releases</link>
+    <item>
+      <title>SmartESS 1.0.0</title>
+      <pubDate>Fri, 11 Dec 2026 09:10:26 +0000</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>First release with auto-update. Tuya / Smart Life plug control (Mac), outage-schedule rule for plugs, outage schedule loads from zoe.com.ua with a VPN on.</p>]]></description>
+      <description xml:lang="ru"><![CDATA[<p>Первый выпуск с автообновлением. Управление розетками Tuya / Smart Life (Mac), правило розеток по графику отключений, график с zoe.com.ua загружается и при включённом VPN.</p>]]></description>
+      <enclosure url="https://github.com/TkachenkoViacheslav/Releases/releases/download/smartess-v1.0.0/SmartESS-mac-1.0.0.zip" length="3355601" type="application/octet-stream" sparkle:edSignature="AHUU4UNYZ6VIcJ1rD4NyM2V6picn0326yOyy8V8SMavgLrozwIAHYJeC+Bk/0q/ZYpQ7zEh6X2vpUR8HZOPTDg=="/>
+    </item>
+  </channel>
+</rss>
