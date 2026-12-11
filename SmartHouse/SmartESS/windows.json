@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "url": "https://github.com/TkachenkoViacheslav/Releases/releases/download/smartess-v1.0.0/SmartESS-win-x64-1.0.0.exe",
+  "sha256": "9f694df4a78b4e6e6dd7663ce581cbba7f562f7503a6a1caf891d8809c602569",
+  "size": 47450310,
+  "notes": "First release with auto-update. Tuya / Smart Life plug control (Mac), outage-schedule rule for plugs, outage schedule loads from zoe.com.ua with a VPN on.",
+  "notes_ru": "Первый выпуск с автообновлением. Управление розетками Tuya / Smart Life (Mac), правило розеток по графику отключений, график с zoe.com.ua загружается и при включённом VPN.",
+  "page": "https://github.com/TkachenkoViacheslav/Releases/releases/tag/smartess-v1.0.0",
+  "published": "2026-12-11T09:10:26+00:00"
+}
